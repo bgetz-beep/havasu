@@ -50,10 +50,10 @@ ${sponsors || "See the sponsors page for current partner list."}
 
 ## Policies
 
-- Gates open 6:00 PM Friday, 11:00 AM Saturday and Sunday
+- Gates open two hours before each performance (5:00 PM Fri, 5:00 PM Sat, 1:00 PM Sun)
+- Performances: 7:00 PM Fri, 7:00 PM Sat, 3:00 PM Sun
 - Outside food and sealed water bottles are welcome; no glass containers
 - General parking is free; preferred parking available on request
-- Mutton busting signup is open to kids ages 4-7 at the Saturday event
 - Event runs rain or shine; refunds only issued if committee cancels
 
 ## Social

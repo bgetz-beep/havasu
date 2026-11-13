@@ -3,7 +3,7 @@ export type Faq = { question: string; answer: string; category: string };
 export const mockFaq: Faq[] = [
   {
     question: "What time do gates open?",
-    answer: "Gates open at 6:00 PM Friday and 11:00 AM Saturday and Sunday.",
+    answer: "Gates open two hours before each performance: 5:00 PM Friday, 5:00 PM Saturday, and 1:00 PM Sunday.",
     category: "Logistics",
   },
   {
@@ -21,7 +21,7 @@ export const mockFaq: Faq[] = [
   {
     question: "Is this event kid-friendly?",
     answer:
-      "Absolutely. Mutton busting signup is open to kids 4 to 7 at the Saturday event.",
+      "Absolutely. The rodeo is a family-friendly event with activities throughout the weekend.",
     category: "Kids",
   },
   {
