@@ -12,24 +12,22 @@ export function SocialWall({
 }) {
   if (posts.length === 0) {
     return (
-      <section className="bg-cream border-b-2 border-charcoal py-20 px-6">
+      <section id="social" className="bg-cream border-b-2 border-charcoal py-20 px-6 scroll-mt-20">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="font-body text-sm uppercase tracking-widest">
-            Follow Along
-          </p>
-          <h2 className="font-display text-5xl md:text-7xl mt-4 mb-10">
-            STAY IN THE LOOP
+          <p className="font-body text-sm text-charcoal/70">Follow Along</p>
+          <h2 className="font-display text-5xl md:text-7xl mt-2 mb-10 uppercase">
+            Stay in the Loop
           </h2>
           <div className="flex justify-center gap-8">
             <ExternalLink
               href={contact.facebookUrl}
-              className="font-display text-3xl"
+              className="font-body text-lg underline underline-offset-4"
             >
               Facebook
             </ExternalLink>
             <ExternalLink
               href={contact.instagramUrl}
-              className="font-display text-3xl"
+              className="font-body text-lg underline underline-offset-4"
             >
               Instagram
             </ExternalLink>
@@ -40,13 +38,11 @@ export function SocialWall({
   }
 
   return (
-    <section className="bg-cream border-b-2 border-charcoal py-20 px-6">
+    <section id="social" className="bg-cream border-b-2 border-charcoal py-20 px-6 scroll-mt-20">
       <div className="max-w-6xl mx-auto">
-        <p className="font-body text-sm uppercase tracking-widest">
-          Follow Along
-        </p>
-        <h2 className="font-display text-5xl md:text-7xl mt-4 mb-12">
-          THE SOCIAL FEED
+        <p className="font-body text-sm text-charcoal/70">Follow Along</p>
+        <h2 className="font-display text-5xl md:text-7xl mt-2 mb-12 uppercase">
+          The Social Feed
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {posts.map((post) => (
@@ -69,7 +65,7 @@ export function SocialWall({
                 </div>
               )}
               <div className="p-4">
-                <p className="font-body text-xs uppercase tracking-widest">
+                <p className="font-body text-xs text-charcoal/70">
                   {post.source}
                 </p>
                 <p className="font-body text-sm mt-2 line-clamp-4">

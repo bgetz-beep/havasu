@@ -24,13 +24,11 @@ export function Gallery({ images }: { images: NormalizedGalleryImage[] }) {
   if (images.length === 0) return null;
 
   return (
-    <section className="bg-charcoal border-b-2 border-charcoal py-20 px-6">
+    <section id="gallery" className="bg-charcoal border-b-2 border-charcoal py-20 px-6 scroll-mt-20">
       <div className="max-w-6xl mx-auto">
-        <p className="font-body text-sm uppercase tracking-widest text-ochre">
-          Gallery
-        </p>
-        <h2 className="font-display text-5xl md:text-7xl text-cream mt-4 mb-12">
-          FROM THE ARENA
+        <p className="font-body text-sm text-ochre">Gallery</p>
+        <h2 className="font-display text-5xl md:text-7xl text-cream mt-2 mb-12 uppercase">
+          From the Arena
         </h2>
         <div className="grid grid-cols-2 md:grid-cols-6 gap-4">
           {images.slice(0, 6).map((img, idx) => {

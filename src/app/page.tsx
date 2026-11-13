@@ -8,6 +8,9 @@ import { SponsorsWall } from "@/components/home/SponsorsWall";
 import { Gallery } from "@/components/home/Gallery";
 import { SocialWall } from "@/components/home/SocialWall";
 import { FaqTeaser } from "@/components/home/FaqTeaser";
+import { AboutSection } from "@/components/home/AboutSection";
+import { VendorRvSection } from "@/components/home/VendorRvSection";
+import { ContactSection } from "@/components/home/ContactSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getSiteData } from "@/lib/data";
 import { fetchSocialPosts } from "@/lib/social";
@@ -37,10 +40,13 @@ export default async function Home() {
       <AtAGlance event={data.event} />
       <SchedulePreview scheduleDays={data.schedule} />
       <TicketsBlock ticketsUrl={data.links.ticketsUrl} />
+      <AboutSection />
       <SponsorsWall sponsors={data.sponsors} />
       <Gallery images={data.gallery} />
+      <VendorRvSection links={data.links} />
       <SocialWall posts={socialPosts} contact={data.contact} />
       <FaqTeaser faqs={data.faq} />
+      <ContactSection event={data.event} contact={data.contact} />
     </>
   );
 }

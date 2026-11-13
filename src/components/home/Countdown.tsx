@@ -40,11 +40,11 @@ export function Countdown({ targetIso }: { targetIso: string }) {
             />
           </div>
           <div className="text-center">
-            <h2 className="font-display text-5xl md:text-7xl leading-[0.95]">
-              LAKE HAVASU<br />STAMPEDE
+            <h2 className="font-display text-5xl md:text-7xl leading-[0.95] uppercase">
+              Lake Havasu<br />Stampede
             </h2>
-            <p className="font-display text-2xl md:text-3xl mt-4 text-terracotta">
-              MARCH 19, 20 AND 21 2027
+            <p className="font-display text-2xl md:text-3xl mt-4 text-terracotta uppercase">
+              March 19, 20 and 21 2027
             </p>
           </div>
           <div className="relative w-32 h-32 md:w-40 md:h-40 shrink-0 justify-self-center md:justify-self-end">
@@ -57,7 +57,7 @@ export function Countdown({ targetIso }: { targetIso: string }) {
             />
           </div>
         </div>
-        <p className="font-body text-sm uppercase tracking-widest mt-10 mb-6">
+        <p className="font-body text-sm text-charcoal/70 mt-10 mb-6">
           Countdown to opening night
         </p>
         <div className="grid grid-cols-4 gap-4 text-center">
@@ -66,7 +66,7 @@ export function Countdown({ targetIso }: { targetIso: string }) {
               <div className="font-display text-6xl md:text-8xl lg:text-9xl text-terracotta leading-none tabular-nums">
                 {mounted ? value : "--"}
               </div>
-              <div className="font-body text-xs uppercase tracking-widest mt-2">
+              <div className="font-body text-xs text-charcoal/70 mt-2">
                 {label}
               </div>
             </div>

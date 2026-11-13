@@ -13,11 +13,11 @@ export function Hero({ event, hero }: { event: NormalizedEvent; hero: Normalized
         className="object-cover opacity-85"
       />
       <div className="absolute inset-0 flex flex-col justify-end p-6 lg:p-16">
-        <h1 className="font-display text-cream text-6xl md:text-8xl lg:text-[10rem] leading-[0.9] whitespace-pre-line">
+        <h1 className="font-display text-cream text-6xl md:text-8xl lg:text-[10rem] leading-[0.9] whitespace-pre-line uppercase">
           {hero.headline}
         </h1>
-        <div className="mt-6 inline-block self-start bg-terracotta text-cream px-4 py-2 font-display text-2xl md:text-3xl">
-          {event.dateDisplay.toUpperCase()} · PRCA RODEO
+        <div className="mt-6 inline-block self-start bg-terracotta text-cream px-4 py-2 font-display text-2xl md:text-3xl uppercase">
+          {event.dateDisplay} · PRCA Rodeo
         </div>
       </div>
     </section>
