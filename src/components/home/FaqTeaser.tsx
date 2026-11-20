@@ -5,33 +5,33 @@ export function FaqTeaser({ faqs }: { faqs: NormalizedFaq[] }) {
   const items = faqs.slice(0, 5);
   if (items.length === 0) return null;
   return (
-    <section id="faq" className="bg-cream border-b-2 border-charcoal py-20 px-6 scroll-mt-20">
+    <section id="faq" className="bg-sand py-20 px-6 scroll-mt-24">
       <div className="max-w-4xl mx-auto">
-        <p className="font-body text-sm text-charcoal/70">Common Questions</p>
-        <h2 className="font-display text-5xl md:text-7xl mt-2 mb-12 uppercase">FAQ</h2>
-        <div className="divide-y-2 divide-charcoal border-y-2 border-charcoal">
-          {items.map((item) => (
-            <details key={item.question} className="group py-6">
-              <summary className="flex justify-between items-start cursor-pointer list-none">
-                <span className="font-body text-lg md:text-xl font-semibold flex-1 pr-6">
-                  {item.question}
-                </span>
-                <span className="font-display text-3xl group-open:rotate-45 transition-transform leading-none">
-                  +
-                </span>
-              </summary>
-              <p className="font-body text-base mt-4 pr-10 whitespace-pre-line">
+        <p className="font-mono text-[11px] tracking-[0.3em] text-ink/60 uppercase">
+          Common Questions
+        </p>
+        <h2 className="font-display text-5xl md:text-7xl mt-3 mb-10 uppercase">FAQ</h2>
+        <div>
+          {items.map((item, i) => (
+            <div
+              key={item.question}
+              className={`py-6 ${i < items.length - 1 ? "border-b-[4px] border-ink" : ""}`}
+            >
+              <h3 className="font-display text-xl md:text-2xl uppercase text-ink">
+                {item.question}
+              </h3>
+              <p className="font-body text-base mt-3 whitespace-pre-line text-ink/85">
                 {item.answer}
               </p>
-            </details>
+            </div>
           ))}
         </div>
-        <div className="mt-8 text-center">
+        <div className="mt-10">
           <Link
             href="/faq"
-            className="font-body text-base underline underline-offset-4"
+            className="font-mono text-xs tracking-[0.2em] uppercase border-b-2 border-ink pb-1 hover:text-blood hover:border-blood transition-colors"
           >
-            See all FAQs →
+            See All FAQs
           </Link>
         </div>
       </div>

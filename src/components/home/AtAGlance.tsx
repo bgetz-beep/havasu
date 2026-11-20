@@ -4,21 +4,24 @@ export function AtAGlance({ event }: { event: NormalizedEvent }) {
   const venue = event.venue.name
     ? event.venue.name.split(",")[0]
     : "Lake Havasu City, Arizona";
-  const kind = event.prcaSanctioned ? "PRCA Sanctioned Rodeo" : "Professional Rodeo";
   return (
-    <section className="bg-cream py-16 px-6">
-      <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 divide-y-2 md:divide-y-0 md:divide-x-2 divide-charcoal">
-        <div className="md:px-6 pb-6 md:pb-0">
-          <p className="font-body text-sm text-charcoal/70">What</p>
-          <p className="font-display text-2xl md:text-3xl mt-1 uppercase">{kind}</p>
+    <section className="bg-sand py-20 px-6">
+      <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-0">
+        <div className="px-6 py-6 md:py-0 md:border-r-[4px] md:border-ink">
+          <p className="font-mono text-[11px] tracking-[0.3em] text-ink/60 uppercase">What</p>
+          <p className="font-display text-3xl md:text-4xl mt-2 uppercase text-ink">
+            PRCA Sanctioned
+          </p>
         </div>
-        <div className="md:px-6 py-6 md:py-0">
-          <p className="font-body text-sm text-charcoal/70">When</p>
-          <p className="font-display text-2xl md:text-3xl mt-1 uppercase">{event.dateDisplay}</p>
+        <div className="px-6 py-6 md:py-0 border-t-[4px] md:border-t-0 border-ink md:border-r-[4px]">
+          <p className="font-mono text-[11px] tracking-[0.3em] text-ink/60 uppercase">When</p>
+          <p className="font-display text-3xl md:text-4xl mt-2 uppercase text-ink">
+            3 Nights
+          </p>
         </div>
-        <div className="md:px-6 pt-6 md:pt-0">
-          <p className="font-body text-sm text-charcoal/70">Where</p>
-          <p className="font-display text-2xl md:text-3xl mt-1 uppercase">{venue}</p>
+        <div className="px-6 py-6 md:py-0 border-t-[4px] md:border-t-0 border-ink">
+          <p className="font-mono text-[11px] tracking-[0.3em] text-ink/60 uppercase">Where</p>
+          <p className="font-display text-3xl md:text-4xl mt-2 uppercase text-ink">{venue}</p>
         </div>
       </div>
     </section>
