@@ -39,6 +39,12 @@ yarn-error.log*
 # claude agent session state (not committed)
 .claude/
 
+# superpowers subagent-driven-development workspace (not committed)
+.superpowers/
+
+# ad-hoc image/color review scratch (not committed)
+.tmp-review/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
