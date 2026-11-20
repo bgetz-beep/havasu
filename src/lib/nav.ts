@@ -12,5 +12,5 @@ export const NAV_ITEMS: NavItem[] = [
   { label: "About", href: "/#about" },
   { label: "FAQ", href: "/#faq" },
   { label: "Contact", href: "/#contact" },
-  { label: "Tickets", href: "https://www.rodeoticket.com/", external: true },
+  { label: "Tickets", href: "https://seatmaxx.com/e/lake-havasu-stampede/lake-havasu-stampede-2027-xpz7", external: true },
 ];

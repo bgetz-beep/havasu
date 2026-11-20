@@ -63,7 +63,7 @@ export type NormalizedHero = {
 };
 
 const DEFAULT_LINKS: NormalizedExternalLinks = {
-  ticketsUrl: "https://www.rodeoticket.com/",
+  ticketsUrl: "https://seatmaxx.com/e/lake-havasu-stampede/lake-havasu-stampede-2027-xpz7",
   vendorApplicationUrl: "https://example.com/vendor-application",
   rvReservationUrl: "https://example.com/rv-reservation",
   muttonBustingUrl: "https://example.com/mutton-busting",

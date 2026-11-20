@@ -9,7 +9,7 @@ export function TicketsBlock({ ticketsUrl }: { ticketsUrl: string }) {
           </h2>
           <p className="font-body text-base mt-6 max-w-md">
             Advance tickets are $5 less than at the gate. Multiple-night passes
-            available. All sales handled by rodeoticket.com.
+            available. Tickets via SeatMaxx.
           </p>
         </div>
         <div className="flex items-center justify-center lg:justify-end">
