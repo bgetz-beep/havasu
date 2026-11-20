@@ -1,4 +1,4 @@
-export type SponsorTier = "Title" | "Gold" | "Silver";
+export type SponsorTier = "Presenting" | "Gold" | "Silver";
 export type Sponsor = {
   name: string;
   logo: string;
@@ -7,16 +7,16 @@ export type Sponsor = {
 };
 
 export const mockSponsors: Sponsor[] = [
-  // Title sponsors
+  // Presenting sponsors (previously labeled "Title" in the data model)
   {
     name: "Honeycutt Horses",
     logo: "/images/sponsors/honeycutt.avif",
-    tier: "Title",
+    tier: "Presenting",
   },
   {
     name: "Gold Spur Productions",
     logo: "/images/sponsors/gold-spur.avif",
-    tier: "Title",
+    tier: "Presenting",
   },
 
   // Gold - national rodeo and consumer brands
