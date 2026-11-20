@@ -1,11 +1,16 @@
 "use client";
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import { getTimeUntil } from "@/lib/countdown";
 
 const ZERO = { days: 0, hours: 0, minutes: 0, seconds: 0 };
 
-export function Countdown({ targetIso }: { targetIso: string }) {
+export function Countdown({
+  targetIso,
+  ticketsUrl,
+}: {
+  targetIso: string;
+  ticketsUrl: string;
+}) {
   const [time, setTime] = useState(ZERO);
   const [mounted, setMounted] = useState(false);
 
@@ -21,56 +26,47 @@ export function Countdown({ targetIso }: { targetIso: string }) {
   const cells: Array<[string, string | number]> = [
     ["Days", time.days],
     ["Hours", pad(time.hours)],
-    ["Minutes", pad(time.minutes)],
-    ["Seconds", pad(time.seconds)],
+    ["Mins", pad(time.minutes)],
+    ["Secs", pad(time.seconds)],
   ];
 
   return (
-    <section className="bg-cream border-y-2 border-charcoal py-16 px-6">
-      <div className="max-w-6xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-[auto_1fr_auto] gap-8 md:gap-10 items-center pb-12 border-b-2 border-charcoal">
-          <div className="relative w-40 h-40 md:w-48 md:h-48 shrink-0 justify-self-center md:justify-self-start">
-            <Image
-              src="/images/logo.avif"
-              alt="Lake Havasu Stampede logo"
-              fill
-              sizes="(max-width: 768px) 160px, 192px"
-              className="object-contain"
-              priority
-            />
-          </div>
-          <div className="text-center">
-            <h2 className="font-display text-5xl md:text-7xl leading-[0.95] uppercase">
-              Lake Havasu<br />Stampede
-            </h2>
-            <p className="font-display text-2xl md:text-3xl mt-4 text-terracotta uppercase">
-              March 19, 20 and 21 2027
-            </p>
-          </div>
-          <div className="relative w-32 h-32 md:w-40 md:h-40 shrink-0 justify-self-center md:justify-self-end">
-            <Image
-              src="/images/sponsors/prca.avif"
-              alt="PRCA Professional Rodeo Cowboys Association logo"
-              fill
-              sizes="(max-width: 768px) 128px, 160px"
-              className="object-contain"
-            />
-          </div>
-        </div>
-        <p className="font-body text-sm text-charcoal/70 mt-10 mb-6">
-          Countdown to opening night
-        </p>
-        <div className="grid grid-cols-4 gap-4 text-center">
+    <section id="tickets" className="bg-ink text-bone py-24 px-6 scroll-mt-24">
+      <div className="max-w-5xl mx-auto text-center">
+        <div className="grid grid-cols-4 gap-4 md:gap-8">
           {cells.map(([label, value]) => (
             <div key={label}>
-              <div className="font-display text-6xl md:text-8xl lg:text-9xl text-terracotta leading-none tabular-nums">
+              <div className="font-display text-blood tabular-nums leading-[0.85] text-[clamp(3.5rem,14vw,14rem)]">
                 {mounted ? value : "--"}
               </div>
-              <div className="font-body text-xs text-charcoal/70 mt-2">
+              <div className="font-mono text-[11px] md:text-sm tracking-[0.2em] text-bone/70 uppercase mt-3">
                 {label}
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="mt-16">
+          <p className="font-mono text-[11px] md:text-sm tracking-[0.3em] text-bone/70 uppercase">
+            Until Opening Night
+          </p>
+          <p className="font-display text-2xl md:text-3xl uppercase mt-2 text-bone">
+            March 19, 2027
+          </p>
+        </div>
+
+        <div className="mt-12">
+          <a
+            href={ticketsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block bg-blood text-bone font-display text-lg md:text-xl uppercase px-10 py-5 hover:bg-bone hover:text-ink transition-colors"
+          >
+            Get Tickets via SeatMaxx <span aria-hidden="true">-&gt;</span>
+          </a>
+          <p className="font-mono text-[10px] tracking-[0.2em] text-bone/50 uppercase mt-4">
+            Tickets via SeatMaxx
+          </p>
         </div>
       </div>
     </section>

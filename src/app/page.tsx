@@ -3,7 +3,6 @@ import { Hero } from "@/components/home/Hero";
 import { Countdown } from "@/components/home/Countdown";
 import { AtAGlance } from "@/components/home/AtAGlance";
 import { SchedulePreview } from "@/components/home/SchedulePreview";
-import { TicketsBlock } from "@/components/home/TicketsBlock";
 import { SponsorsWall } from "@/components/home/SponsorsWall";
 import { Gallery } from "@/components/home/Gallery";
 import { SocialWall } from "@/components/home/SocialWall";
@@ -36,13 +35,12 @@ export default async function Home() {
       <JsonLd data={eventLd({ event: data.event, links: data.links, contact: data.contact })} />
       <JsonLd data={faqLd(data.faq.slice(0, 5))} />
       <Hero event={data.event} hero={data.hero} />
-      <Countdown targetIso={countdownTarget} />
+      <Countdown targetIso={countdownTarget} ticketsUrl={data.links.ticketsUrl} />
       <AtAGlance event={data.event} />
-      <SchedulePreview scheduleDays={data.schedule} />
-      <TicketsBlock ticketsUrl={data.links.ticketsUrl} />
       <AboutSection />
-      <SponsorsWall sponsors={data.sponsors} />
+      <SchedulePreview scheduleDays={data.schedule} />
       <Gallery images={data.gallery} />
+      <SponsorsWall sponsors={data.sponsors} />
       <VendorRvSection links={data.links} />
       <SocialWall posts={socialPosts} contact={data.contact} />
       <FaqTeaser faqs={data.faq} />
