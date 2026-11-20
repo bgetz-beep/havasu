@@ -2,67 +2,52 @@ import type { NormalizedExternalLinks } from "@/lib/data";
 
 export function VendorRvSection({ links }: { links: NormalizedExternalLinks }) {
   return (
-    <>
-      <section
-        id="vendor"
-        className="bg-cream border-b-2 border-charcoal py-20 px-6 scroll-mt-20"
-      >
-        <div className="max-w-3xl mx-auto">
-          <p className="font-body text-sm text-charcoal/70">Vendor Information</p>
-          <h2 className="font-display text-5xl md:text-7xl mt-2 mb-6 uppercase">
+    <section id="vendor" className="bg-bone py-20 px-6 scroll-mt-24">
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-[1fr_8px_1fr] gap-10 md:gap-0">
+        <div className="md:pr-10">
+          <p className="font-mono text-[11px] tracking-[0.3em] text-ink/60 uppercase">
+            Vendor Information
+          </p>
+          <h2 className="font-display text-4xl md:text-6xl mt-3 mb-6 uppercase">
             Sell at the Stampede
           </h2>
-          <div className="font-body text-lg space-y-4">
-            <p>
-              Vendor applications for the 2027 Havasu Stampede are reviewed on a
-              rolling basis. Priority is given to Arizona-based food and craft
-              vendors.
-            </p>
-            <p>
-              Booth fees and electrical requirements are detailed in the
-              application packet.
-            </p>
-          </div>
+          <p className="font-body text-base text-ink/85 leading-relaxed">
+            Vendor applications for the 2027 Havasu Stampede are reviewed on a
+            rolling basis. Priority is given to Arizona-based food and craft
+            vendors.
+          </p>
           <a
             href={links.vendorApplicationUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block mt-8 bg-terracotta text-cream px-6 py-3 font-body font-semibold hover:bg-ochre transition-colors"
+            className="inline-block mt-8 font-mono text-xs tracking-[0.2em] uppercase border-b-2 border-ink pb-1 hover:text-blood hover:border-blood transition-colors"
           >
-            Apply now ↗
+            Apply Now <span aria-hidden="true">-&gt;</span>
           </a>
         </div>
-      </section>
-      <section
-        id="rv"
-        className="bg-sand border-b-2 border-charcoal py-20 px-6 scroll-mt-20"
-      >
-        <div className="max-w-3xl mx-auto">
-          <p className="font-body text-sm text-charcoal/70">RV Information</p>
-          <h2 className="font-display text-5xl md:text-7xl mt-2 mb-6 uppercase">
+        <div className="hidden md:block bg-ink" aria-hidden="true" />
+        <div className="md:pl-10" id="rv">
+          <p className="font-mono text-[11px] tracking-[0.3em] text-ink/60 uppercase">
+            RV Information
+          </p>
+          <h2 className="font-display text-4xl md:text-6xl mt-3 mb-6 uppercase">
             Stay at the Grounds
           </h2>
-          <div className="font-body text-lg space-y-4">
-            <p>
-              Dry camping passes are available for all three nights of the
-              Stampede. First come, first served. Passes include access to
-              shared water and dump facilities.
-            </p>
-            <p>
-              Hookups are not available on-site. See the reservation link for
-              current pricing.
-            </p>
-          </div>
+          <p className="font-body text-base text-ink/85 leading-relaxed">
+            Dry camping passes are available for all three nights of the
+            Stampede. First come, first served. Shared water and dump facilities.
+            No hookups on-site.
+          </p>
           <a
             href={links.rvReservationUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block mt-8 bg-turquoise text-cream px-6 py-3 font-body font-semibold hover:bg-ochre transition-colors"
+            className="inline-block mt-8 font-mono text-xs tracking-[0.2em] uppercase border-b-2 border-ink pb-1 hover:text-blood hover:border-blood transition-colors"
           >
-            Reserve RV pass ↗
+            Reserve RV Pass <span aria-hidden="true">-&gt;</span>
           </a>
         </div>
-      </section>
-    </>
+      </div>
+    </section>
   );
 }
