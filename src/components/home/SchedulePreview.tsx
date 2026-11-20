@@ -9,7 +9,7 @@ function pickTime(items: NormalizedScheduleDay["items"], match: RegExp): string 
 export function SchedulePreview({ scheduleDays }: { scheduleDays: NormalizedScheduleDay[] }) {
   const days = scheduleDays.slice(0, 3);
   return (
-    <section id="schedule" className="bg-bone scroll-mt-24">
+    <section id="schedule" className="bg-sand scroll-mt-24">
       <div className="max-w-6xl mx-auto px-6 lg:px-12 pt-20 pb-6">
         <p className="font-mono text-[11px] tracking-[0.3em] text-ink/60 uppercase">
           Three Nights

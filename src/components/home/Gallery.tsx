@@ -59,12 +59,9 @@ export function Gallery({ images }: { images: NormalizedGalleryImage[] }) {
           })}
         </div>
         <div className="mt-16 text-center">
-          <p className="font-display text-bone text-3xl md:text-5xl uppercase mb-6">
-            See It Live - March 19-21
-          </p>
           <a
             href="#tickets"
-            className="inline-block bg-blood text-bone font-display text-lg md:text-xl uppercase px-10 py-5 hover:bg-bone hover:text-ink transition-colors"
+            className="inline-block bg-blood text-bone font-display text-lg md:text-xl uppercase px-10 py-5 hover:bg-ink transition-colors"
           >
             Get Tickets
           </a>

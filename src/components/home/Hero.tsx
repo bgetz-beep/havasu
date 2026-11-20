@@ -30,7 +30,7 @@ export function Hero({ event, hero }: { event: NormalizedEvent; hero: Normalized
         <div className="mt-8 flex flex-wrap items-center gap-6">
           <a
             href="#tickets"
-            className="bg-blood text-bone font-display text-base lg:text-lg uppercase px-8 py-4 hover:bg-bone hover:text-ink transition-colors"
+            className="bg-blood text-bone font-display text-base lg:text-lg uppercase px-8 py-4 hover:bg-ink transition-colors"
           >
             Get Tickets
           </a>

@@ -38,7 +38,7 @@ export default async function VendorPage() {
             href={links.vendorApplicationUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block mt-8 bg-blood text-bone px-8 py-5 font-display text-2xl hover:bg-blood transition-colors"
+            className="inline-block mt-8 bg-blood text-bone px-8 py-5 font-display text-2xl hover:bg-ink transition-colors"
           >
             APPLY NOW
           </a>

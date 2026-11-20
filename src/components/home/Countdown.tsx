@@ -60,13 +60,10 @@ export function Countdown({
             href={ticketsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-blood text-bone font-display text-lg md:text-xl uppercase px-10 py-5 hover:bg-bone hover:text-ink transition-colors"
+            className="inline-block bg-blood text-bone font-display text-lg md:text-xl uppercase px-10 py-5 hover:bg-ink transition-colors"
           >
             Get Tickets via SeatMaxx <span aria-hidden="true">-&gt;</span>
           </a>
-          <p className="font-mono text-[10px] tracking-[0.2em] text-bone/50 uppercase mt-4">
-            Tickets via SeatMaxx
-          </p>
         </div>
       </div>
     </section>
