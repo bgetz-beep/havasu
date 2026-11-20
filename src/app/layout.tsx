@@ -3,6 +3,7 @@ import { Anton, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { StickyTicketBar } from "@/components/layout/StickyTicketBar";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { siteConfig } from "@/lib/site";
 import { organizationLd, websiteLd } from "@/lib/jsonld";
@@ -59,6 +60,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         <JsonLd data={organizationLd(data.contact)} />
         <JsonLd data={websiteLd()} />
+        <StickyTicketBar />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
