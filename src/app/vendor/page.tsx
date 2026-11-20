@@ -23,7 +23,7 @@ export default async function VendorPage() {
         ])}
       />
       <PageHero eyebrow="Vendor Information" title="Sell at the Stampede" />
-      <section className="bg-cream py-16 px-6 lg:px-16">
+      <section className="bg-bone py-16 px-6 lg:px-16">
         <div className="max-w-3xl mx-auto space-y-6 font-body text-lg">
           <p>
             Vendor applications for the 2027 Havasu Stampede are reviewed on a
@@ -38,9 +38,9 @@ export default async function VendorPage() {
             href={links.vendorApplicationUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block mt-8 bg-terracotta text-cream px-8 py-5 font-display text-2xl hover:bg-ochre transition-colors"
+            className="inline-block mt-8 bg-blood text-bone px-8 py-5 font-display text-2xl hover:bg-blood transition-colors"
           >
-            APPLY NOW ↗
+            APPLY NOW
           </a>
         </div>
       </section>

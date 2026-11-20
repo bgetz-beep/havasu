@@ -7,14 +7,6 @@
   --color-sand: #F2E8D5;
   --color-blood: #8B1A1A;
 
-  /* Legacy aliases - remapped to new palette so existing utilities keep working.
-     Removed in Task 12 once all components are migrated. */
-  --color-terracotta: #8B1A1A; /* was #D4421A - now Blood */
-  --color-charcoal:   #0A0A0A; /* was #1A1A1A - now Ink */
-  --color-cream:      #FFFFFF; /* was already white */
-  --color-turquoise:  #0A0A0A; /* was #0F6E6E - now Ink */
-  --color-ochre:      #8B1A1A; /* was #C98B2A - now Blood */
-
   --font-display: var(--font-display-google), "Impact", "Oswald", "Bebas Neue", sans-serif;
   --font-body: var(--font-body-google), system-ui, -apple-system, sans-serif;
   --font-mono: var(--font-mono-google), ui-monospace, Menlo, Consolas, monospace;

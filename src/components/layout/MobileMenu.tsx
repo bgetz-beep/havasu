@@ -26,8 +26,8 @@ export function MobileMenu({ ticketsUrl }: { ticketsUrl?: string }) {
         Menu
       </button>
       {open && (
-        <div className="fixed inset-0 z-50 bg-cream flex flex-col">
-          <div className="flex justify-between items-center p-4 border-b-2 border-charcoal">
+        <div className="fixed inset-0 z-50 bg-bone flex flex-col">
+          <div className="flex justify-between items-center p-4 border-b-2 border-ink">
             <span className="font-display text-xl">Havasu Stampede</span>
             <button
               onClick={() => setOpen(false)}
@@ -45,9 +45,9 @@ export function MobileMenu({ ticketsUrl }: { ticketsUrl?: string }) {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setOpen(false)}
-                  className="bg-terracotta text-cream font-display text-3xl px-5 py-4 inline-block"
+                  className="bg-blood text-bone font-display text-3xl px-5 py-4 inline-block"
                 >
-                  Buy Tickets ↗
+                  Buy Tickets
                 </Link>
               ) : (
                 <Link
@@ -58,7 +58,7 @@ export function MobileMenu({ ticketsUrl }: { ticketsUrl?: string }) {
                   onClick={() => setOpen(false)}
                   className="font-display text-3xl"
                 >
-                  {item.label}{item.external ? " ↗" : ""}
+                  {item.label}
                 </Link>
               )
             )}

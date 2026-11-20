@@ -41,7 +41,7 @@ export default async function AboutPage() {
         eyebrow={page?.eyebrow ?? "Our Story"}
         title={page?.title ?? "About the Stampede"}
       />
-      <section className="bg-cream py-16 px-6 lg:px-16">
+      <section className="bg-bone py-16 px-6 lg:px-16">
         <div className="max-w-3xl mx-auto font-body text-lg prose-styles">
           {page?.body ? <PortableText value={page.body} /> : FALLBACK_BODY}
         </div>

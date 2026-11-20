@@ -24,10 +24,10 @@ export default async function ContactPage() {
         ])}
       />
       <PageHero eyebrow="Get in Touch" title="Contact" />
-      <section className="bg-cream py-16 px-6 lg:px-16">
+      <section className="bg-bone py-16 px-6 lg:px-16">
         <div className="max-w-3xl mx-auto space-y-10 font-body text-lg">
           <div>
-            <p className="font-body text-sm uppercase tracking-widest text-charcoal/70">
+            <p className="font-body text-sm uppercase tracking-widest text-ink/70">
               Email
             </p>
             <a
@@ -39,7 +39,7 @@ export default async function ContactPage() {
           </div>
           {contact.phone && (
             <div>
-              <p className="font-body text-sm uppercase tracking-widest text-charcoal/70">
+              <p className="font-body text-sm uppercase tracking-widest text-ink/70">
                 Phone
               </p>
               <a
@@ -51,7 +51,7 @@ export default async function ContactPage() {
             </div>
           )}
           <div>
-            <p className="font-body text-sm uppercase tracking-widest text-charcoal/70">
+            <p className="font-body text-sm uppercase tracking-widest text-ink/70">
               Venue
             </p>
             <p className="font-display text-2xl mt-1">{event.venue.name}</p>
@@ -62,11 +62,11 @@ export default async function ContactPage() {
               rel="noopener noreferrer"
               className="inline-block mt-2 underline underline-offset-4"
             >
-              Get directions ↗
+              Get directions
             </a>
           </div>
           <div>
-            <p className="font-body text-sm uppercase tracking-widest text-charcoal/70">
+            <p className="font-body text-sm uppercase tracking-widest text-ink/70">
               Follow
             </p>
             <div className="flex gap-6 mt-2">

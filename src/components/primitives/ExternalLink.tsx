@@ -10,9 +10,9 @@ export function ExternalLink({ href, children, className = "" }: ExternalLinkPro
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className={`underline underline-offset-4 decoration-charcoal hover:decoration-terracotta ${className}`}
+      className={`underline underline-offset-4 decoration-ink hover:decoration-blood ${className}`}
     >
-      {children} ↗
+      {children}
     </a>
   );
 }

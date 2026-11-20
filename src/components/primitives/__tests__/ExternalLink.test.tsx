@@ -3,9 +3,9 @@ import { describe, it, expect } from "vitest";
 import { ExternalLink } from "../ExternalLink";
 
 describe("ExternalLink", () => {
-  it("renders children with trailing arrow glyph", () => {
+  it("renders children without arrow glyph", () => {
     render(<ExternalLink href="https://example.com">Buy Tickets</ExternalLink>);
-    expect(screen.getByRole("link")).toHaveTextContent("Buy Tickets ↗");
+    expect(screen.getByRole("link")).toHaveTextContent("Buy Tickets");
   });
 
   it("opens in new tab with noopener", () => {

@@ -25,17 +25,17 @@ export default async function SchedulePage() {
         ])}
       />
       <PageHero eyebrow="Three Days" title="Full Schedule" />
-      <section className="bg-cream py-16 px-6 lg:px-16">
+      <section className="bg-bone py-16 px-6 lg:px-16">
         <div className="max-w-5xl mx-auto space-y-16">
           {schedule.map((day) => (
-            <div key={day.dayLabel} className="border-t-2 border-charcoal pt-6">
+            <div key={day.dayLabel} className="border-t-2 border-ink pt-6">
               <p className="font-body text-sm uppercase tracking-widest">
                 {day.date}
               </p>
               <h2 className="font-display text-5xl mt-2">
                 {day.dayLabel.toUpperCase()}
               </h2>
-              <ul className="mt-8 divide-y divide-charcoal/30">
+              <ul className="mt-8 divide-y divide-ink/30">
                 {day.items.map((item) => (
                   <li
                     key={item.time}

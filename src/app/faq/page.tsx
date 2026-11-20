@@ -25,12 +25,12 @@ export default async function FaqPage() {
         ])}
       />
       <PageHero eyebrow="Common Questions" title="FAQ" />
-      <section className="bg-cream py-16 px-6 lg:px-16">
+      <section className="bg-bone py-16 px-6 lg:px-16">
         <div className="max-w-3xl mx-auto space-y-12">
           {categories.map((cat) => (
-            <div key={cat} className="border-t-2 border-charcoal pt-6">
+            <div key={cat} className="border-t-2 border-ink pt-6">
               <h2 className="font-display text-3xl">{cat.toUpperCase()}</h2>
-              <div className="mt-6 divide-y-2 divide-charcoal">
+              <div className="mt-6 divide-y-2 divide-ink">
                 {faq
                   .filter((f) => f.category === cat)
                   .map((f) => (

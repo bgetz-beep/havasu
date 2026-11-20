@@ -23,7 +23,7 @@ export default async function RvPage() {
         ])}
       />
       <PageHero eyebrow="RV Information" title="Stay at the Grounds" />
-      <section className="bg-cream py-16 px-6 lg:px-16">
+      <section className="bg-bone py-16 px-6 lg:px-16">
         <div className="max-w-3xl mx-auto space-y-6 font-body text-lg">
           <p>
             Dry camping passes are available for all three nights of the
@@ -38,9 +38,9 @@ export default async function RvPage() {
             href={links.rvReservationUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block mt-8 bg-turquoise text-cream px-8 py-5 font-display text-2xl hover:bg-ochre transition-colors"
+            className="inline-block mt-8 bg-ink text-bone px-8 py-5 font-display text-2xl hover:bg-blood transition-colors"
           >
-            RESERVE RV PASS ↗
+            RESERVE RV PASS
           </a>
         </div>
       </section>

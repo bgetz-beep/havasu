@@ -9,7 +9,7 @@ export async function Footer() {
     item.label === "Tickets" ? { ...item, href: links.ticketsUrl } : item
   );
   return (
-    <footer className="border-t-2 border-charcoal bg-charcoal text-cream">
+    <footer className="border-t-2 border-ink bg-ink text-bone">
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 px-4 lg:px-8 py-12">
         <div>
           <p className="font-display text-3xl">HAVASU STAMPEDE</p>
