@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Big_Shoulders, Space_Grotesk } from "next/font/google";
+import { Anton, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -8,16 +8,22 @@ import { siteConfig } from "@/lib/site";
 import { organizationLd, websiteLd } from "@/lib/jsonld";
 import { getSiteData } from "@/lib/data";
 
-const displayFont = Big_Shoulders({
+const displayFont = Anton({
   subsets: ["latin"],
-  weight: ["700", "900"],
+  weight: "400",
   variable: "--font-display-google",
 });
 
-const bodyFont = Space_Grotesk({
+const bodyFont = Inter({
   subsets: ["latin"],
-  weight: ["400", "500", "700"],
+  weight: ["400", "500"],
   variable: "--font-body-google",
+});
+
+const monoFont = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: "500",
+  variable: "--font-mono-google",
 });
 
 export const metadata: Metadata = {
@@ -48,7 +54,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${displayFont.variable} ${bodyFont.variable} h-full antialiased`}
+      className={`${displayFont.variable} ${bodyFont.variable} ${monoFont.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <JsonLd data={organizationLd(data.contact)} />
