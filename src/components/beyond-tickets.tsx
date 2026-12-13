@@ -35,7 +35,7 @@ export function BeyondTickets({ tone }: { tone?: "default" | "muted" | "primary"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
           variants={grid}
-          className="grid gap-6 md:grid-cols-3"
+          className="grid gap-6 md:grid-cols-2 lg:grid-cols-4"
         >
           {HOME.beyond.cards.map((c) => (
             <motion.article

@@ -3,6 +3,8 @@ import { TICKETS_URL, RV_PASS_URL } from "@/lib/config";
 
 const VENDOR_MAILTO =
   "mailto:info@havasustampede.com?subject=Vendor%20Inquiry%20-%20Lake%20Havasu%20Stampede";
+const MUTTON_SIGNUP_MAILTO =
+  "mailto:info@havasustampede.com?subject=Mutton%20Busting%20Signup%20-%20Lake%20Havasu%20Stampede";
 
 export const HOME = {
   hero: {
@@ -44,6 +46,14 @@ export const HOME = {
           "Put your business in front of the Havasu Stampede crowd. See our current partners or reach out to join them.",
         cta: "View Sponsors",
         href: "/sponsors",
+        external: false,
+      },
+      {
+        title: "Mutton Busting",
+        body:
+          "Kids ride or race sheep, rodeo style (not a PRCA event). Ages 4 to 7, under 70 lbs. Sign up to put your rider on the dirt.",
+        cta: "Sign Up",
+        href: MUTTON_SIGNUP_MAILTO,
         external: false,
       },
     ],
