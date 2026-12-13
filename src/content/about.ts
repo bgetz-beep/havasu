@@ -1,13 +1,12 @@
 import type { GalleryImage } from "@/lib/types";
 
 export const ABOUT = {
-  heading: "About the Stampede",
-  lede: "Professional rodeo on the Havasu dirt, every March.",
+  heading: "About Us",
+  lede: "",
   story: {
-    heading: "What We Ride For",
+    heading: "",
     paragraphs: [
-      "The Lake Havasu Stampede brings PRCA professional rodeo to Lake Havasu City, Arizona. Three nights of bareback, saddle bronc, bull riding, barrel racing, tie-down roping, team roping, and steer wrestling.",
-      "The Stampede is produced by a community of volunteers, stock contractors, sponsors, and local businesses who believe Lake Havasu deserves a weekend of pro rodeo every spring.",
+      "The top Cowboys and Cowgirls in the sport of professional rodeo make their way to Lake Havasu to compete in all 7 major events of rodeo (Bareback Riding, Steer Wrestling, Tie Down Roping, Saddle Bronc Riding, Team Roping, Barrel Racing and Bull Riding). The Havasu Stampede is proud to be a part of the Professional Rodeo Cowboys Association!",
     ],
   },
   image: {
