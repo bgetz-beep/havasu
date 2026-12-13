@@ -26,30 +26,45 @@ const WAVE_PEAK = 0.12; // fraction of cycle when each letter peaks
 const WAVE_SETTLED = 0.24; // fraction of cycle when each letter is back at 0
 
 function WaveTitle({ title, startDelay = 0.6 }: { title: string; startDelay?: number }) {
-  // Split preserving spaces so the gap stays natural.
-  const chars = Array.from(title);
+  // Group letters by word so each word is nowrap but spaces are wrap points.
+  const words = title.split(" ");
+  let charIndex = 0;
   return (
-    <span className="inline-flex flex-nowrap whitespace-nowrap">
-      {chars.map((ch, i) => {
-        if (ch === " ") {
-          return <span key={i} className="inline-block w-[0.3em]" />;
-        }
-        return (
-          <motion.span
-            key={i}
-            className="inline-block will-change-transform"
-            animate={{ y: ["0%", "-22%", "0%", "0%"] }}
-            transition={{
-              duration: WAVE_CYCLE,
-              repeat: Infinity,
-              ease: "easeInOut",
-              times: [0, WAVE_PEAK, WAVE_SETTLED, 1],
-              delay: startDelay + i * 0.06,
-            }}
-          >
-            {ch}
-          </motion.span>
+    <span className="inline">
+      {words.map((word, wi) => {
+        const wordSpan = (
+          <span key={`w${wi}`} className="inline-block whitespace-nowrap">
+            {Array.from(word).map((ch) => {
+              const i = charIndex++;
+              return (
+                <motion.span
+                  key={i}
+                  className="inline-block will-change-transform"
+                  animate={{ y: ["0%", "-22%", "0%", "0%"] }}
+                  transition={{
+                    duration: WAVE_CYCLE,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                    times: [0, WAVE_PEAK, WAVE_SETTLED, 1],
+                    delay: startDelay + i * 0.06,
+                  }}
+                >
+                  {ch}
+                </motion.span>
+              );
+            })}
+          </span>
         );
+        if (wi < words.length - 1) {
+          charIndex += 1;
+          return (
+            <span key={`g${wi}`}>
+              {wordSpan}
+              <span className="inline-block w-[0.3em]"> </span>
+            </span>
+          );
+        }
+        return wordSpan;
       })}
     </span>
   );
@@ -135,7 +150,7 @@ export function Hero({
         ) : (
           <motion.h1
             variants={line}
-            className="mt-4 font-display text-[clamp(2.75rem,13vw,9rem)] tracking-wide uppercase leading-[0.9] whitespace-nowrap"
+            className="mt-4 font-display text-[clamp(2rem,8vw,5.5rem)] tracking-wide uppercase leading-[0.95] max-w-[min(90vw,52rem)]"
           >
             <WaveTitle title={title} />
           </motion.h1>
@@ -144,7 +159,7 @@ export function Hero({
         {brandImage && (
           <motion.p
             variants={line}
-            className="mt-6 font-display uppercase tracking-wide text-primary-foreground text-[clamp(2.5rem,10vw,6rem)] leading-[0.95] whitespace-nowrap"
+            className="mt-6 font-display uppercase tracking-wide text-primary-foreground text-[clamp(2rem,7vw,4.5rem)] leading-[0.95] max-w-[min(90vw,48rem)]"
           >
             <WaveTitle title={title} />
           </motion.p>
