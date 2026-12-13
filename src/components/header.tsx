@@ -32,8 +32,8 @@ export default function Header() {
   return (
     <motion.header
       animate={{
-        backgroundColor: scrolled ? "rgba(245, 238, 223, 0.95)" : "rgba(245, 238, 223, 0)",
-        borderColor: scrolled ? "var(--border)" : "rgba(217, 207, 185, 0)",
+        backgroundColor: scrolled ? "rgba(255, 255, 255, 0.95)" : "rgba(255, 255, 255, 0)",
+        borderColor: scrolled ? "var(--border)" : "rgba(229, 229, 229, 0)",
       }}
       transition={{ duration: 0.3, ease: "easeOut" }}
       className="fixed top-0 inset-x-0 z-50 backdrop-blur border-b"

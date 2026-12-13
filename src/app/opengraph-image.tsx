@@ -44,7 +44,7 @@ export default async function OpengraphImage() {
           <div
             style={{
               fontSize: 110,
-              color: "#f5eedf",
+              color: "#ffffff",
               fontWeight: 900,
               lineHeight: 1,
               marginTop: 18,
@@ -54,7 +54,7 @@ export default async function OpengraphImage() {
           >
             Lake Havasu Stampede
           </div>
-          <div style={{ fontSize: 36, color: "#f5eedf", marginTop: 18, opacity: 0.92 }}>
+          <div style={{ fontSize: 36, color: "#ffffff", marginTop: 18, opacity: 0.92 }}>
             PRCA Rodeo
           </div>
         </div>
