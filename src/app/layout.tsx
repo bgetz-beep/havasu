@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Alfa_Slab_One, Playfair_Display, Source_Serif_4, Oswald } from "next/font/google";
 import "./globals.css";
+import Header from "@/components/header";
+import Footer from "@/components/footer";
+import StickyTicketBar from "@/components/sticky-ticket-bar";
 
 const alfaSlab = Alfa_Slab_One({
   variable: "--font-alfa-slab",
@@ -57,7 +60,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${alfaSlab.variable} ${playfair.variable} ${sourceSerif.variable} ${oswald.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <Header />
         {children}
+        <Footer />
+        <StickyTicketBar />
       </body>
     </html>
   );
