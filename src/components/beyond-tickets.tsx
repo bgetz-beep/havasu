@@ -107,10 +107,10 @@ function CardDialogContent({ card }: { card: Card }) {
   const ctaInternal = !card.cta.external && card.cta.href.startsWith("/");
   return (
     <DialogContent
-      className="max-w-[calc(100%-1.5rem)] sm:max-w-xl md:max-w-2xl p-0 bg-card overflow-hidden"
+      className="flex flex-col gap-0 p-0 bg-card overflow-hidden w-[calc(100vw-1rem)] sm:w-auto sm:max-w-xl md:max-w-2xl lg:max-w-3xl max-h-[calc(100vh-1rem)] sm:max-h-[90vh]"
       showCloseButton
     >
-      <div className="relative aspect-[16/9] bg-muted">
+      <div className="relative shrink-0 aspect-[16/9] sm:aspect-[21/9] bg-muted">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={card.image}
@@ -118,7 +118,7 @@ function CardDialogContent({ card }: { card: Card }) {
           className="w-full h-full object-cover"
         />
       </div>
-      <div className="p-6 md:p-8 space-y-5 max-h-[70vh] overflow-y-auto">
+      <div className="flex-1 overflow-y-auto overscroll-contain p-5 sm:p-6 md:p-8 space-y-5">
         <DialogTitle className="font-display text-2xl md:text-3xl uppercase tracking-wide">
           {card.title}
         </DialogTitle>
