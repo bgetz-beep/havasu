@@ -52,9 +52,31 @@ export default function EventInfoPage() {
         <Container>
           <Reveal className="max-w-3xl mx-auto space-y-6" stagger={0.1}>
             <h2 className="font-display text-3xl uppercase tracking-wide">{S.vendors.heading}</h2>
-            {S.vendors.body.map((p, i) => (
+            {S.vendors.intro.map((p, i) => (
               <p key={i} className="text-lg leading-relaxed">{p}</p>
             ))}
+            <ul className="mt-2 space-y-3 list-disc pl-6 text-base leading-relaxed">
+              {S.vendors.requirements.map((r, i) => (
+                <li key={i}>{r}</li>
+              ))}
+            </ul>
+            <p className="pt-2 text-base leading-relaxed">
+              To apply, contact {S.vendors.apply.contactName} at{" "}
+              <a
+                href={`mailto:${S.vendors.apply.email}?subject=Vendor%20Inquiry%20-%20Lake%20Havasu%20Stampede`}
+                className="underline hover:no-underline"
+              >
+                {S.vendors.apply.email}
+              </a>
+              .
+            </p>
+            <a
+              href={`mailto:${S.vendors.apply.email}?subject=Vendor%20Inquiry%20-%20Lake%20Havasu%20Stampede`}
+              className="inline-flex items-center rounded-md bg-accent px-6 py-3 text-accent-foreground font-display uppercase tracking-wide text-sm shadow-md hover:bg-accent/90 transition"
+            >
+              {S.vendors.apply.label}
+              <span aria-hidden="true" className="ml-2">&rarr;</span>
+            </a>
           </Reveal>
         </Container>
       </Section>
@@ -66,6 +88,15 @@ export default function EventInfoPage() {
             {S.rv.body.map((p, i) => (
               <p key={i} className="text-lg leading-relaxed">{p}</p>
             ))}
+            <a
+              href={S.rv.cta.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center rounded-md bg-accent px-6 py-3 text-accent-foreground font-display uppercase tracking-wide text-sm shadow-md hover:bg-accent/90 transition"
+            >
+              {S.rv.cta.label}
+              <span aria-hidden="true" className="ml-2">&rarr;</span>
+            </a>
           </Reveal>
         </Container>
       </Section>
@@ -77,6 +108,13 @@ export default function EventInfoPage() {
             {S.sponsors.body.map((p, i) => (
               <p key={i} className="text-lg leading-relaxed">{p}</p>
             ))}
+            <a
+              href={`mailto:${S.sponsors.cta.email}?subject=Sponsorship%20Inquiry%20-%20Lake%20Havasu%20Stampede`}
+              className="inline-flex items-center rounded-md bg-accent px-6 py-3 text-accent-foreground font-display uppercase tracking-wide text-sm shadow-md hover:bg-accent/90 transition"
+            >
+              {S.sponsors.cta.label}
+              <span aria-hidden="true" className="ml-2">&rarr;</span>
+            </a>
           </Reveal>
         </Container>
       </Section>

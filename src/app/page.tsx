@@ -6,6 +6,7 @@ import { Container } from "@/components/container";
 import { Reveal } from "@/components/reveal";
 import { Button } from "@/components/ui/button";
 import { TicketCards } from "@/components/ticket-cards";
+import { BeyondTickets } from "@/components/beyond-tickets";
 import { GalleryCarousel } from "@/components/gallery-carousel";
 import { HomeSchema } from "@/components/home-schema";
 import { HOME } from "@/content/home";
@@ -67,6 +68,8 @@ export default function HomePage() {
       </Section>
 
       <TicketCards tone="muted" />
+
+      <BeyondTickets />
 
       <Section tone="muted">
         <Container>

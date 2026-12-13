@@ -12,5 +12,8 @@ export const PERFORMANCES = {
 export const ORDER_LOOKUP_EMBED =
   "https://seatmaxx.com/embed/lake-havasu-stampede/order-lookup";
 
+export const RV_PASS_URL =
+  "https://seatmaxx.com/e/lake-havasu-stampede/store/8c538a47-218b-4db3-9e8c-d0972b9cc630";
+
 // Replace with real Formspree form ID before launching the contact form.
 export const FORMSPREE_FORM_ID = "PLACEHOLDER_FORM_ID";

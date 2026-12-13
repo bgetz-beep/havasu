@@ -1,5 +1,10 @@
 import type { GalleryImage } from "@/lib/types";
-import { TICKETS_URL } from "@/lib/config";
+import { TICKETS_URL, RV_PASS_URL } from "@/lib/config";
+
+const VENDOR_MAILTO =
+  "mailto:info@havasustampede.com?subject=Vendor%20Inquiry%20-%20Lake%20Havasu%20Stampede";
+const SPONSOR_MAILTO =
+  "mailto:info@havasustampede.com?subject=Sponsorship%20Inquiry%20-%20Lake%20Havasu%20Stampede";
 
 export const HOME = {
   hero: {
@@ -14,6 +19,35 @@ export const HOME = {
     body: [
       "The Lake Havasu Stampede brings PRCA professional rodeo to the Arizona desert on March 19, 20, and 21, 2027. Friday and Saturday performances begin at 7:00 PM. Sunday rides at 3:00 PM. Gates open two hours before each show.",
       "Bull riding, bareback, saddle bronc, barrel racing, tie-down roping, team roping, and steer wrestling. Same cowboys and cowgirls you see on the national circuit, under the lights at Lake Havasu.",
+    ],
+  },
+  beyond: {
+    heading: "Also at the Stampede",
+    cards: [
+      {
+        title: "RV Passes",
+        body:
+          "Park your rig for the weekend. RV passes are sold through our ticketing partner SeatMaxx.",
+        cta: "Buy RV Pass",
+        href: RV_PASS_URL,
+        external: true,
+      },
+      {
+        title: "Vendors",
+        body:
+          "Booth fee is $300. Bring your own setup; we provide bare ground, water, and limited 110v electricity. See Event Info for the full vendor terms.",
+        cta: "Apply as a Vendor",
+        href: VENDOR_MAILTO,
+        external: false,
+      },
+      {
+        title: "Sponsors",
+        body:
+          "Put your business in front of the Havasu Stampede crowd. We work with local and regional sponsors across every price tier.",
+        cta: "Become a Sponsor",
+        href: SPONSOR_MAILTO,
+        external: false,
+      },
     ],
   },
   gallery: {
