@@ -162,15 +162,16 @@ export function Hero({
         {cta && (
           <motion.div variants={line} className="mt-10">
             {cta.external ? (
-              <a href={cta.href} target="_blank" rel="noopener noreferrer">
-                <Button
-                  nativeButton={false}
-                  size="lg"
-                  className="bg-accent hover:bg-accent/90 text-accent-foreground font-display tracking-widest uppercase px-8 py-6 text-base"
-                >
-                  {cta.label}
-                </Button>
-              </a>
+              <Button
+                render={
+                  <a href={cta.href} target="_blank" rel="noopener noreferrer" />
+                }
+                nativeButton={false}
+                size="lg"
+                className="bg-accent hover:bg-accent/90 text-accent-foreground font-display tracking-widest uppercase px-8 py-6 text-base"
+              >
+                {cta.label}
+              </Button>
             ) : (
               <Button
                 render={<Link href={cta.href} />}
