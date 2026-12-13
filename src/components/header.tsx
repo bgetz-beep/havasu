@@ -30,14 +30,7 @@ export default function Header() {
   }, []);
 
   return (
-    <motion.header
-      animate={{
-        backgroundColor: scrolled ? "rgba(255, 255, 255, 0.95)" : "rgba(255, 255, 255, 0)",
-        borderColor: scrolled ? "var(--border)" : "rgba(229, 229, 229, 0)",
-      }}
-      transition={{ duration: 0.3, ease: "easeOut" }}
-      className="fixed top-0 inset-x-0 z-50 backdrop-blur border-b"
-    >
+    <header className="fixed top-0 inset-x-0 z-50 border-b border-border bg-white/80 backdrop-blur-md">
       <motion.div
         animate={{ paddingTop: scrolled ? 8 : 20, paddingBottom: scrolled ? 8 : 20 }}
         transition={{ duration: 0.3, ease: "easeOut" }}
@@ -66,9 +59,7 @@ export default function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className={`font-display tracking-wide text-sm uppercase hover:text-accent transition-colors ${
-                scrolled ? "text-foreground" : "text-primary-foreground drop-shadow"
-              }`}
+              className="font-display tracking-wide text-sm uppercase text-foreground hover:text-accent transition-colors"
             >
               {item.label}
             </Link>
@@ -79,11 +70,7 @@ export default function Header() {
           href={TICKETS_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className={`hidden lg:inline-flex items-center rounded-md px-5 py-2.5 font-display uppercase tracking-widest text-sm transition-colors ${
-            scrolled
-              ? "bg-accent text-accent-foreground hover:bg-accent/90"
-              : "bg-accent text-accent-foreground hover:bg-accent/90 drop-shadow"
-          }`}
+          className="hidden lg:inline-flex items-center rounded-md px-5 py-2.5 font-display uppercase tracking-widest text-sm bg-accent text-accent-foreground hover:bg-accent/90 transition-colors"
         >
           Tickets
         </Link>
@@ -94,7 +81,7 @@ export default function Header() {
               <Button
                 variant="ghost"
                 size="icon"
-                className={`lg:hidden ${scrolled ? "" : "text-primary-foreground"}`}
+                className="lg:hidden"
                 aria-label="Open menu"
               />
             }
@@ -128,6 +115,6 @@ export default function Header() {
           </SheetContent>
         </Sheet>
       </motion.div>
-    </motion.header>
+    </header>
   );
 }
