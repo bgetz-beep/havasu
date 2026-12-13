@@ -43,7 +43,7 @@ export default function Header() {
             className="relative"
           >
             <Image
-              src="/images/logo/lhs-logo.jpg"
+              src="/images/logo/lhs-logo-mark.avif"
               alt={SITE.name}
               fill
               priority
@@ -93,7 +93,7 @@ export default function Header() {
               <SheetTitle className="sr-only">{SITE.shortName}</SheetTitle>
               <div className="relative mx-auto h-24 w-40">
                 <Image
-                  src="/images/logo/lhs-logo.jpg"
+                  src="/images/logo/lhs-logo-mark.avif"
                   alt={SITE.name}
                   fill
                   sizes="160px"
