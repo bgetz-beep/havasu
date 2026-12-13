@@ -27,6 +27,7 @@ const PLAN_VISIT = [
 
 const ABOUT_LINKS = [
   { href: "/about", label: "About the Stampede" },
+  { href: "/sponsors", label: "Sponsors" },
   { href: "/news", label: "News" },
   { href: "/press-kit", label: "Press Kit" },
   { href: "/contact", label: "Contact" },

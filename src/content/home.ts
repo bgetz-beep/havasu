@@ -3,8 +3,6 @@ import { TICKETS_URL, RV_PASS_URL } from "@/lib/config";
 
 const VENDOR_MAILTO =
   "mailto:info@havasustampede.com?subject=Vendor%20Inquiry%20-%20Lake%20Havasu%20Stampede";
-const SPONSOR_MAILTO =
-  "mailto:info@havasustampede.com?subject=Sponsorship%20Inquiry%20-%20Lake%20Havasu%20Stampede";
 
 export const HOME = {
   hero: {
@@ -43,9 +41,9 @@ export const HOME = {
       {
         title: "Sponsors",
         body:
-          "Put your business in front of the Havasu Stampede crowd. We work with local and regional sponsors across every price tier.",
-        cta: "Become a Sponsor",
-        href: SPONSOR_MAILTO,
+          "Put your business in front of the Havasu Stampede crowd. See our current partners or reach out to join them.",
+        cta: "View Sponsors",
+        href: "/sponsors",
         external: false,
       },
     ],

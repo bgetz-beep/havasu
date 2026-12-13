@@ -37,7 +37,7 @@ export type Sponsor = {
   name: string;
   logo?: string;
   url?: string;
-  tier: string;
+  tier?: string;
 };
 
 export type NewsPost = {

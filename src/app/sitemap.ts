@@ -10,6 +10,7 @@ const CORE_ROUTES = [
   "/faqs",
   "/contact",
   "/press-kit",
+  "/sponsors",
   "/news",
 ];
 
