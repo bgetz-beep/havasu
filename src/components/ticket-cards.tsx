@@ -64,7 +64,7 @@ const CARDS: Card[] = [
     body: "Gates 1 PM · Rodeo 3 PM",
     cta: "Buy Sunday Tickets",
     href: PERFORMANCES.sunday,
-    image: fallbackImage(2),
+    image: fallbackImage(4),
   },
 ];
 
@@ -79,9 +79,6 @@ export function TicketCards({ tone }: { tone?: "default" | "muted" | "primary" }
           <h2 className="mt-3 font-display text-4xl md:text-6xl tracking-wide uppercase">
             Pick Your Night
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-            Three performances of PRCA action. Grab a single night or ride the whole weekend.
-          </p>
         </div>
         <motion.div
           initial="hidden"
