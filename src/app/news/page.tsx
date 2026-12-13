@@ -1,23 +1,18 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
 import { Container } from "@/components/container";
 import { NEWS } from "@/content/news";
 import { SITE } from "@/content/site";
-import { SITE_URL } from "@/lib/config";
+import { buildPageMetadata } from "@/lib/seo";
 
-const TITLE = `News and Updates | ${SITE.shortName}`;
-const DESC = `Latest news, ticket releases, and updates for the ${SITE.name} on ${SITE.eventDates}.`;
-
-export function generateMetadata() {
-  return {
-    title: TITLE,
-    description: DESC,
-    alternates: { canonical: `${SITE_URL}/news` },
-    openGraph: { title: TITLE, description: DESC, url: `${SITE_URL}/news`, type: "website" },
-    twitter: { card: "summary_large_image", title: TITLE, description: DESC },
-  };
-}
+export const metadata: Metadata = buildPageMetadata({
+  title: "News and Updates · Lake Havasu Stampede",
+  description:
+    "Ticket releases, performer lineups, and event-day updates for the Lake Havasu Stampede 2027 weekend.",
+  path: "/news",
+});
 
 export default function Page() {
   const sorted = [...NEWS].sort((a, b) => b.date.localeCompare(a.date));

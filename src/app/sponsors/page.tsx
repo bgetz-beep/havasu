@@ -1,20 +1,17 @@
+import type { Metadata } from "next";
 import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
 import { Container } from "@/components/container";
 import { SponsorsGrid } from "@/components/sponsors-grid";
 import { SPONSORS } from "@/content/sponsors";
-import { SITE } from "@/content/site";
-import { SITE_URL } from "@/lib/config";
+import { buildPageMetadata } from "@/lib/seo";
 
-const TITLE = `Sponsors | ${SITE.shortName}`;
-const DESC = `The partners who make the ${SITE.name} possible.`;
-
-export const metadata = {
-  title: TITLE,
-  description: DESC,
-  alternates: { canonical: `${SITE_URL}/sponsors` },
-  openGraph: { title: TITLE, description: DESC, url: `${SITE_URL}/sponsors`, type: "website" },
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "Sponsors · Lake Havasu Stampede",
+  description:
+    "The partners that make the Lake Havasu Stampede possible: local and national sponsors including PRCA, Pendleton, Justin Boots, Coors Banquet, Big O Tires, Star Nursery, and more.",
+  path: "/sponsors",
+});
 
 export default function SponsorsPage() {
   return (

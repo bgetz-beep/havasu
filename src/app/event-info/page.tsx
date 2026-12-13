@@ -2,18 +2,16 @@ import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
 import { Container } from "@/components/container";
 import { Reveal } from "@/components/reveal";
+import type { Metadata } from "next";
 import { EVENT_INFO } from "@/content/event-info";
-import { SITE } from "@/content/site";
-import { SITE_URL } from "@/lib/config";
+import { buildPageMetadata } from "@/lib/seo";
 
-const TITLE = `Event Info | ${SITE.shortName}`;
-const DESC = `Gates, policies, vendors, RV camping, and sponsorships for the ${SITE.name} on ${SITE.eventDates}.`;
-
-export const metadata = {
-  title: TITLE,
-  description: DESC,
-  alternates: { canonical: `${SITE_URL}/event-info` },
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "Event Info · Lake Havasu Stampede 2027",
+  description:
+    "Everything you need to know for the 2027 Lake Havasu Stampede: gates and performance times, bag and cooler policies, vendor booth terms and pricing, RV passes, and sponsorship opportunities.",
+  path: "/event-info",
+});
 
 export default function EventInfoPage() {
   const S = EVENT_INFO.sections;

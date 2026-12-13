@@ -5,12 +5,19 @@ import { ContactForm } from "@/components/contact-form";
 import { FaqAccordion } from "@/components/faq-accordion";
 import { Reveal } from "@/components/reveal";
 import { DirectionsButton } from "@/components/directions-button";
+import type { Metadata } from "next";
 import { CONTACT } from "@/content/contact";
 import { FAQS } from "@/content/faqs";
 import { SITE } from "@/content/site";
 import { ORDER_LOOKUP_EMBED } from "@/lib/config";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata = { title: `${CONTACT.heading} | Lake Havasu Stampede` };
+export const metadata: Metadata = buildPageMetadata({
+  title: "Contact · Lake Havasu Stampede",
+  description:
+    "Reach the Lake Havasu Stampede team for ticket questions, vendor inquiries, sponsorships, and media. Includes the official SeatMaxx order-lookup tool for ticket holders and directions to the Lake Havasu Rodeo Grounds.",
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (

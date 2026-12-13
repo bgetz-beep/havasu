@@ -1,10 +1,11 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
 import { Container } from "@/components/container";
 import { NEWS } from "@/content/news";
-import { SITE_URL } from "@/lib/config";
+import { buildPageMetadata } from "@/lib/seo";
 
 type Params = { slug: string };
 
@@ -12,22 +13,22 @@ export function generateStaticParams(): Params[] {
   return NEWS.map((p) => ({ slug: p.slug }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<Params> }) {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<Params>;
+}): Promise<Metadata> {
   const p = await params;
   const post = NEWS.find((n) => n.slug === p.slug);
   if (!post) return {};
-  return {
+  return buildPageMetadata({
     title: post.title,
     description: post.excerpt,
-    alternates: { canonical: `${SITE_URL}/news/${post.slug}` },
-    openGraph: {
-      title: post.title,
-      description: post.excerpt,
-      url: `${SITE_URL}/news/${post.slug}`,
-      type: "article",
-      publishedTime: post.date,
-    },
-  };
+    path: `/news/${post.slug}`,
+    type: "article",
+    image: post.cover,
+    publishedTime: post.date,
+  });
 }
 
 export default async function NewsPost({ params }: { params: Promise<Params> }) {

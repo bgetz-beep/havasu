@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
@@ -6,16 +7,15 @@ import { Reveal } from "@/components/reveal";
 import { PRESS_KIT } from "@/content/press-kit";
 import { SITE } from "@/content/site";
 import { SITE_URL, TICKETS_URL } from "@/lib/config";
+import { buildPageMetadata } from "@/lib/seo";
 
-const TITLE = `Press Kit | ${SITE.shortName}`;
-const DESC = `Media press kit for the ${SITE.name} - event boilerplate, key facts, and contact info.`;
-
-export const metadata = {
-  title: TITLE,
-  description: DESC,
-  alternates: { canonical: `${SITE_URL}/press-kit` },
-  openGraph: { title: TITLE, description: DESC, url: `${SITE_URL}/press-kit`, type: "article" },
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "Press Kit · Lake Havasu Stampede",
+  description:
+    "Media press kit for the Lake Havasu Stampede PRCA Rodeo: event boilerplate, short and one-line descriptions, key facts, and media contact.",
+  path: "/press-kit",
+  type: "article",
+});
 
 export default function Page() {
   return (

@@ -37,20 +37,56 @@ export const metadata: Metadata = {
     template: "%s | Lake Havasu Stampede",
   },
   description:
-    "PRCA-sanctioned rodeo in Lake Havasu City, Arizona on March 19-21, 2027. Three nights of professional rodeo.",
+    "The Lake Havasu Stampede is a PRCA-sanctioned professional rodeo in Lake Havasu City, Arizona, March 19-21, 2027. Three nights of bareback, saddle bronc, bull riding, barrel racing, tie-down roping, team roping, and steer wrestling. Tickets on sale now.",
+  applicationName: "Lake Havasu Stampede",
+  authors: [{ name: "Lake Havasu Stampede" }],
+  creator: "Lake Havasu Stampede",
+  publisher: "Lake Havasu Stampede",
+  category: "Sports & Recreation",
+  keywords: [
+    "Lake Havasu Stampede",
+    "Lake Havasu Rodeo",
+    "Havasu Stampede",
+    "Lake Havasu City rodeo",
+    "PRCA rodeo Arizona",
+    "Arizona rodeo 2027",
+    "March 2027 rodeo",
+    "bull riding Arizona",
+    "barrel racing Arizona",
+    "saddle bronc",
+    "Lake Havasu Rodeo Grounds",
+    "rodeo near Phoenix",
+    "rodeo near Las Vegas",
+    "Spring Break rodeo Arizona",
+  ],
   alternates: { canonical: "https://www.havasustampede.com/" },
   openGraph: {
     type: "website",
     siteName: "Lake Havasu Stampede",
     url: "https://www.havasustampede.com/",
     locale: "en_US",
+    title: "Lake Havasu Stampede · PRCA Rodeo · March 19-21, 2027",
+    description:
+      "Three nights of PRCA professional rodeo in Lake Havasu City, Arizona. Friday and Saturday 7 PM, Sunday 3 PM. Gates open two hours before each performance.",
   },
-  twitter: { card: "summary_large_image" },
+  twitter: {
+    card: "summary_large_image",
+    title: "Lake Havasu Stampede · PRCA Rodeo · March 19-21, 2027",
+    description:
+      "Three nights of PRCA professional rodeo in Lake Havasu City, Arizona.",
+  },
   robots: {
     index: true,
     follow: true,
-    googleBot: { index: true, follow: true, "max-image-preview": "large" },
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
+  formatDetection: { telephone: false },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

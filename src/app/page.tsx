@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Hero } from "@/components/hero";
@@ -10,6 +11,14 @@ import { BeyondTickets } from "@/components/beyond-tickets";
 import { GalleryCarousel } from "@/components/gallery-carousel";
 import { HomeSchema } from "@/components/home-schema";
 import { HOME } from "@/content/home";
+import { buildPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildPageMetadata({
+  title: "Lake Havasu Stampede · PRCA Rodeo · March 19-21, 2027",
+  description:
+    "Three nights of PRCA professional rodeo on the Havasu dirt. Friday March 19, Saturday March 20, Sunday March 21, 2027 at the Lake Havasu Rodeo Grounds. Bull riding, bareback, saddle bronc, barrel racing, tie-down roping, team roping, and steer wrestling. Buy tickets, RV passes, and mutton busting signups online.",
+  path: "/",
+});
 
 export default function HomePage() {
   return (

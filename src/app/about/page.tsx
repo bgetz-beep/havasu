@@ -1,11 +1,18 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
 import { Container } from "@/components/container";
 import { Reveal } from "@/components/reveal";
 import { ABOUT } from "@/content/about";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata = { title: `${ABOUT.heading} | Lake Havasu Stampede` };
+export const metadata: Metadata = buildPageMetadata({
+  title: "About Us · Lake Havasu Stampede",
+  description:
+    "The Lake Havasu Stampede brings top PRCA Cowboys and Cowgirls to Lake Havasu, Arizona to compete in all seven major rodeo events. Learn about the Stampede, the PRCA sanctioning, and the community behind the event.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

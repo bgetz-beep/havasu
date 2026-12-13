@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
 import { Container } from "@/components/container";
@@ -5,8 +6,14 @@ import { ScheduleDayCard } from "@/components/schedule-day";
 import { AddToCalendar } from "@/components/add-to-calendar";
 import { DirectionsButton } from "@/components/directions-button";
 import { SCHEDULE } from "@/content/schedule";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata = { title: `${SCHEDULE.heading} | Lake Havasu Stampede` };
+export const metadata: Metadata = buildPageMetadata({
+  title: "Schedule · Lake Havasu Stampede 2027",
+  description:
+    "Performance schedule for the Lake Havasu Stampede on March 19, 20, and 21, 2027. Friday and Saturday performances at 7 PM, Sunday at 3 PM. Gates open two hours before each performance. Per-night tickets and add-to-calendar links.",
+  path: "/schedule",
+});
 
 export default function SchedulePage() {
   const firstPerf = SCHEDULE.days[0].items.find((i) => i.startIso && i.endIso);
