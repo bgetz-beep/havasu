@@ -1,27 +1,31 @@
 import type { MetadataRoute } from "next";
-import { absoluteUrl } from "@/lib/site";
+import { SITE_URL } from "@/lib/config";
+import { NEWS } from "@/content/news";
 
-const STATIC_ROUTES: Array<{
-  path: string;
-  priority: number;
-  changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"];
-}> = [
-  { path: "/", priority: 1.0, changeFrequency: "weekly" },
-  { path: "/schedule", priority: 0.9, changeFrequency: "weekly" },
-  { path: "/sponsors", priority: 0.7, changeFrequency: "monthly" },
-  { path: "/vendor", priority: 0.6, changeFrequency: "monthly" },
-  { path: "/rv", priority: 0.6, changeFrequency: "monthly" },
-  { path: "/about", priority: 0.5, changeFrequency: "yearly" },
-  { path: "/faq", priority: 0.7, changeFrequency: "monthly" },
-  { path: "/contact", priority: 0.5, changeFrequency: "yearly" },
+const CORE_ROUTES = [
+  "",
+  "/about",
+  "/schedule",
+  "/event-info",
+  "/faqs",
+  "/contact",
+  "/press-kit",
+  "/news",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
-  return STATIC_ROUTES.map((r) => ({
-    url: absoluteUrl(r.path),
-    lastModified: now,
-    changeFrequency: r.changeFrequency,
-    priority: r.priority,
+  const lastModified = new Date();
+  const core = CORE_ROUTES.map((path) => ({
+    url: `${SITE_URL}${path}`,
+    lastModified,
+    changeFrequency: "monthly" as const,
+    priority: path === "" ? 1 : 0.7,
   }));
+  const news = NEWS.map((p) => ({
+    url: `${SITE_URL}/news/${p.slug}`,
+    lastModified: new Date(p.date),
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+  return [...core, ...news];
 }
