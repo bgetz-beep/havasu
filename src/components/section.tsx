@@ -24,15 +24,17 @@ export function Section({
   tone = "default",
   variant = "fade-up",
   className,
+  id,
   children,
 }: {
   tone?: Tone;
   variant?: Variant;
   className?: string;
+  id?: string;
   children: React.ReactNode;
 }) {
   return (
-    <section className={cn("py-16 md:py-24", toneClass[tone], className)}>
+    <section id={id} className={cn("py-16 md:py-24", toneClass[tone], className)}>
       <motion.div
         initial="hidden"
         whileInView="visible"
