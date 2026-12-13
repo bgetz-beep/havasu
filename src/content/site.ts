@@ -6,11 +6,11 @@ export const SITE = {
   location: "Lake Havasu City, Arizona",
   eventDates: "March 19-21, 2027",
   venue: {
-    name: "Lake Havasu Rodeo Arena",
-    address: "TBD",
-    city: "Lake Havasu City",
+    name: "Lake Havasu Rodeo Grounds",
+    address: "7602 Dub Campbell Pkwy",
+    city: "Lake Havasu",
     state: "AZ",
-    zip: "86403",
+    zip: "86406",
   },
   social: {
     instagram: "https://instagram.com/havasustampede",
