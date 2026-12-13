@@ -23,6 +23,5 @@ export const NAV: NavItem[] = [
   { href: "/schedule", label: "Schedule" },
   { href: "/event-info", label: "Event Info" },
   { href: "/about", label: "About" },
-  { href: "/news", label: "News" },
   { href: "/contact", label: "Contact" },
 ];
