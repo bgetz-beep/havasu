@@ -36,7 +36,7 @@ const ABOUT_LINKS = [
 export default function Footer() {
   return (
     <footer className="bg-primary text-primary-foreground mt-auto">
-      <div className="mx-auto max-w-7xl px-4 py-12 grid gap-10 md:grid-cols-4">
+      <div className="mx-auto max-w-7xl px-4 py-12 grid gap-6 md:gap-10 md:grid-cols-4">
         <div className="md:col-span-2">
           <p className="font-display text-2xl tracking-wide uppercase">{SITE.shortName}</p>
           <p className="mt-2 text-sm opacity-80">{SITE.eventDates}</p>

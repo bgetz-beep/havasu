@@ -111,11 +111,11 @@ export function TicketCards({ tone }: { tone?: "default" | "muted" | "primary" }
                 </span>
               </div>
 
-              <div className="relative z-10 flex h-full flex-col justify-end p-8">
+              <div className="relative z-10 flex h-full flex-col justify-end p-5 md:p-8">
                 <p className="font-display uppercase tracking-widest text-sm opacity-90">
                   {c.day}
                 </p>
-                <p className="mt-1 font-display text-5xl md:text-6xl tracking-wide uppercase leading-[0.9]">
+                <p className="mt-1 font-display text-4xl sm:text-5xl md:text-6xl tracking-wide uppercase leading-[0.9]">
                   {c.date}
                 </p>
                 <p className="mt-4 text-base md:text-lg text-primary-foreground/90">

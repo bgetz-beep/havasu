@@ -81,7 +81,7 @@ export function AddToCalendar({
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.98 }}
             transition={{ duration: 0.16, ease: [0.22, 1, 0.36, 1] }}
-            className="absolute right-0 mt-2 min-w-[220px] bg-card text-card-foreground rounded-lg shadow-xl border border-border overflow-hidden z-50"
+            className="absolute right-0 mt-2 min-w-[220px] max-w-[calc(100vw-2rem)] bg-card text-card-foreground rounded-lg shadow-xl border border-border overflow-hidden z-50"
           >
             {items.map((item, i) =>
               item.href ? (

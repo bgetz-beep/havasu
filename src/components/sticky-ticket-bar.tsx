@@ -18,7 +18,7 @@ export default function StickyTicketBar() {
 
   return (
     <div
-      className={`lg:hidden fixed bottom-0 inset-x-0 z-40 bg-accent text-accent-foreground transition-transform ${
+      className={`lg:hidden fixed bottom-0 inset-x-0 z-40 bg-accent text-accent-foreground transition-transform pb-[env(safe-area-inset-bottom)] ${
         visible ? "translate-y-0" : "translate-y-full"
       }`}
     >
@@ -26,7 +26,7 @@ export default function StickyTicketBar() {
         href={TICKETS_URL}
         target="_blank"
         rel="noopener noreferrer"
-        className="block px-4 py-3 text-center font-display uppercase tracking-widest text-sm"
+        className="block px-4 py-4 text-center font-display uppercase tracking-widest text-sm"
       >
         Get Tickets
       </Link>

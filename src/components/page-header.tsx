@@ -15,7 +15,7 @@ export function PageHeader({
   eyebrow?: string;
 }) {
   return (
-    <div className="relative overflow-hidden bg-primary text-primary-foreground pt-40 pb-16 md:pt-48 md:pb-24">
+    <div className="relative overflow-hidden bg-primary text-primary-foreground pt-32 pb-12 sm:pt-40 sm:pb-16 md:pt-48 md:pb-24">
       <Container>
         {eyebrow && (
           <motion.p
@@ -38,7 +38,7 @@ export function PageHeader({
           initial={{ opacity: 0, y: 36 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, ease: EASE, delay: eyebrow ? 0.25 : 0.15 }}
-          className="font-display text-5xl md:text-6xl tracking-wide uppercase leading-[0.95]"
+          className="font-display text-4xl sm:text-5xl md:text-6xl tracking-wide uppercase leading-[0.95] break-words"
         >
           {heading}
         </motion.h1>
@@ -54,7 +54,7 @@ export function PageHeader({
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: EASE, delay: eyebrow ? 0.55 : 0.45 }}
-            className="mt-6 text-lg md:text-xl opacity-90 max-w-2xl"
+            className="mt-6 text-base sm:text-lg md:text-xl opacity-90 max-w-2xl"
           >
             {lede}
           </motion.p>

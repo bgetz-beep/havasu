@@ -62,8 +62,7 @@ export default function ContactPage() {
               <iframe
                 src={ORDER_LOOKUP_EMBED}
                 title="Find your tickets"
-                className="block w-full border-0"
-                height={520}
+                className="block w-full border-0 min-h-[480px] sm:min-h-[520px] h-[70vh] max-h-[640px]"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
