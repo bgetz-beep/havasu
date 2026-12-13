@@ -11,8 +11,8 @@ export const ABOUT = {
     ],
   },
   image: {
-    src: "/images/home/hero.webp",
+    src: "/images/home/hero.avif",
     alt: "Saddle bronc action at the Lake Havasu Stampede",
-    credit: "",
+    credit: "Ian McGivney",
   } satisfies Partial<GalleryImage>,
 };
