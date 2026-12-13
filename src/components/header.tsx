@@ -15,6 +15,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { NAV, SITE } from "@/content/site";
+import { TICKETS_URL } from "@/lib/config";
 
 const SCROLL_THRESHOLD = 40;
 
@@ -73,6 +74,19 @@ export default function Header() {
             </Link>
           ))}
         </nav>
+
+        <Link
+          href={TICKETS_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`hidden lg:inline-flex items-center rounded-md px-5 py-2.5 font-display uppercase tracking-widest text-sm transition-colors ${
+            scrolled
+              ? "bg-accent text-accent-foreground hover:bg-accent/90"
+              : "bg-accent text-accent-foreground hover:bg-accent/90 drop-shadow"
+          }`}
+        >
+          Tickets
+        </Link>
 
         <Sheet>
           <SheetTrigger

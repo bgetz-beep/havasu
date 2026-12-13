@@ -1,11 +1,12 @@
 import type { GalleryImage } from "@/lib/types";
+import { TICKETS_URL } from "@/lib/config";
 
 export const HOME = {
   hero: {
     eyebrow: "Lake Havasu Stampede",
     title: "March 19 · 20 · 21",
     subtitle: "2027 · PRCA Rodeo · Lake Havasu City",
-    cta: { label: "Get Tickets", href: "/schedule" },
+    cta: { label: "Get Tickets", href: TICKETS_URL, external: true },
     backgroundImage: "/images/home/hero.webp",
   },
   intro: {

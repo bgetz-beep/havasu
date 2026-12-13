@@ -66,7 +66,7 @@ export function Hero({
   eyebrow?: string;
   title: string;
   subtitle?: string;
-  cta?: { label: string; href: string };
+  cta?: { label: string; href: string; external?: boolean };
   backgroundImage: string;
   brandImage?: { src: string; alt: string; width: number; height: number };
 }) {
@@ -161,15 +161,34 @@ export function Hero({
 
         {cta && (
           <motion.div variants={line} className="mt-10">
-            <Button
-              render={<Link href={cta.href} />}
-              nativeButton={false}
-              size="lg"
-              className="bg-accent hover:bg-accent/90 text-accent-foreground font-display tracking-widest uppercase px-8 py-6 text-base"
-            >
-              {cta.label}
-            </Button>
-            <div className="mt-4">
+            {cta.external ? (
+              <a href={cta.href} target="_blank" rel="noopener noreferrer">
+                <Button
+                  nativeButton={false}
+                  size="lg"
+                  className="bg-accent hover:bg-accent/90 text-accent-foreground font-display tracking-widest uppercase px-8 py-6 text-base"
+                >
+                  {cta.label}
+                </Button>
+              </a>
+            ) : (
+              <Button
+                render={<Link href={cta.href} />}
+                nativeButton={false}
+                size="lg"
+                className="bg-accent hover:bg-accent/90 text-accent-foreground font-display tracking-widest uppercase px-8 py-6 text-base"
+              >
+                {cta.label}
+              </Button>
+            )}
+            <div className="mt-4 flex flex-col gap-3">
+              <Link
+                href="/schedule"
+                className="inline-flex items-center font-display uppercase tracking-widest text-sm border border-primary-foreground/60 rounded-md px-5 py-2.5 text-primary-foreground hover:border-accent hover:text-accent transition-colors w-fit"
+              >
+                See Schedule
+                <span aria-hidden="true" className="ml-2">&rarr;</span>
+              </Link>
               <Link
                 href="/contact#find-tickets"
                 className="inline-flex items-center font-display uppercase tracking-widest text-sm text-primary-foreground/90 hover:text-accent transition-colors"
