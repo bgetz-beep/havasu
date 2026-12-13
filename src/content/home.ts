@@ -7,7 +7,7 @@ export const HOME = {
     title: "Lake Havasu Stampede",
     subtitle: "PRCA Rodeo · Lake Havasu City",
     cta: { label: "Get Tickets", href: TICKETS_URL, external: true },
-    backgroundImage: "/images/home/hero.webp",
+    backgroundImage: "/images/home/hero.avif",
   },
   intro: {
     heading: "Three Nights on the Havasu Dirt",
