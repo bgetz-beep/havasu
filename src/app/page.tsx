@@ -15,7 +15,7 @@ export default function HomePage() {
     <main className="flex-1">
       <HomeSchema />
       <Hero
-        eyebrow="Lake Havasu Stampede"
+        eyebrow={HOME.hero.eyebrow}
         title={HOME.hero.title}
         subtitle={HOME.hero.subtitle}
         cta={HOME.hero.cta}
