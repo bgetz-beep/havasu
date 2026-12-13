@@ -3,7 +3,6 @@
 import { useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { Plus } from "lucide-react";
 import { Section } from "@/components/section";
 import { Container } from "@/components/container";
 import {
@@ -55,43 +54,68 @@ export function BeyondTickets({ tone }: { tone?: "default" | "muted" | "primary"
           variants={grid}
           className="grid gap-6 md:grid-cols-2 lg:grid-cols-4"
         >
-          {HOME.beyond.cards.map((c) => (
-            <motion.button
-              key={c.key}
-              type="button"
-              variants={cardVariant}
-              onClick={() => setOpenKey(c.key)}
-              className="group text-left flex flex-col rounded-xl border border-border bg-card overflow-hidden shadow-sm hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-shadow"
-            >
-              <div className="relative aspect-[4/3] bg-muted overflow-hidden">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={c.image}
-                  alt={c.imageAlt}
-                  loading="lazy"
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <span className="absolute top-3 right-3 inline-flex items-center gap-1 rounded-full bg-black/70 text-white px-3 py-1 text-xs font-display uppercase tracking-widest">
-                  <Plus className="h-3 w-3" aria-hidden="true" />
-                  More
-                </span>
-              </div>
-              <div className="flex flex-col flex-1 p-5 md:p-6">
-                <h3 className="font-display text-xl md:text-2xl uppercase tracking-wide">
-                  {c.title}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  {c.teaser}
-                </p>
-                <span className="mt-5 inline-flex items-center font-display uppercase tracking-widest text-xs text-accent">
-                  Read more
-                  <span aria-hidden="true" className="ml-2 transition-transform group-hover:translate-x-1">
-                    &rarr;
-                  </span>
-                </span>
-              </div>
-            </motion.button>
-          ))}
+          {HOME.beyond.cards.map((c) => {
+            const ctaInternal = !c.cta.external && c.cta.href.startsWith("/");
+            return (
+              <motion.article
+                key={c.key}
+                variants={cardVariant}
+                className="group flex flex-col rounded-xl border border-border bg-card overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+              >
+                <button
+                  type="button"
+                  onClick={() => setOpenKey(c.key)}
+                  className="text-left flex flex-col flex-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  <div className="relative aspect-[4/3] bg-muted overflow-hidden">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={c.image}
+                      alt={c.imageAlt}
+                      loading="lazy"
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="flex flex-col flex-1 p-5 md:p-6">
+                    <h3 className="font-display text-xl md:text-2xl uppercase tracking-wide">
+                      {c.title}
+                    </h3>
+                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                      {c.teaser}
+                    </p>
+                    <span className="mt-5 inline-flex items-center font-display uppercase tracking-widest text-xs text-accent">
+                      Read more
+                      <span aria-hidden="true" className="ml-2 transition-transform group-hover:translate-x-1">
+                        &rarr;
+                      </span>
+                    </span>
+                  </div>
+                </button>
+                <div className="px-5 md:px-6 pb-5 md:pb-6">
+                  {ctaInternal ? (
+                    <Link
+                      href={c.cta.href}
+                      className="inline-flex w-full justify-center items-center rounded-md bg-accent px-5 py-3 text-accent-foreground font-display uppercase tracking-widest text-sm shadow-sm hover:bg-accent/90 transition"
+                    >
+                      {c.cta.label}
+                      <span aria-hidden="true" className="ml-2">&rarr;</span>
+                    </Link>
+                  ) : (
+                    <a
+                      href={c.cta.href}
+                      {...(c.cta.external
+                        ? { target: "_blank", rel: "noopener noreferrer" }
+                        : {})}
+                      className="inline-flex w-full justify-center items-center rounded-md bg-accent px-5 py-3 text-accent-foreground font-display uppercase tracking-widest text-sm shadow-sm hover:bg-accent/90 transition"
+                    >
+                      {c.cta.label}
+                      <span aria-hidden="true" className="ml-2">&rarr;</span>
+                    </a>
+                  )}
+                </div>
+              </motion.article>
+            );
+          })}
         </motion.div>
       </Container>
 

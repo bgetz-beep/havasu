@@ -1,10 +1,8 @@
 import type { GalleryImage } from "@/lib/types";
-import { TICKETS_URL, RV_PASS_URL } from "@/lib/config";
+import { TICKETS_URL, RV_PASS_URL, MUTTON_BUSTING_URL } from "@/lib/config";
 
 const VENDOR_MAILTO =
   "mailto:info@havasustampede.com?subject=Vendor%20Inquiry%20-%20Lake%20Havasu%20Stampede";
-const MUTTON_SIGNUP_MAILTO =
-  "mailto:info@havasustampede.com?subject=Mutton%20Busting%20Signup%20-%20Lake%20Havasu%20Stampede";
 
 export const HOME = {
   hero: {
@@ -120,7 +118,7 @@ export const HOME = {
             "Riders must weigh under 70 lbs.",
           ],
         },
-        cta: { label: "Sign Up", href: MUTTON_SIGNUP_MAILTO, external: false },
+        cta: { label: "Sign Up", href: MUTTON_BUSTING_URL, external: true },
       },
     ],
   },
