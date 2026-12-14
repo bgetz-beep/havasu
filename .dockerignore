@@ -1,0 +1,17 @@
+node_modules
+.next
+.git
+.github
+.vscode
+.idea
+.env*
+!.env.example
+npm-debug.log*
+.DS_Store
+coverage
+tests
+*.log
+README.md
+.claude
+.superpowers
+docs/superpowers
