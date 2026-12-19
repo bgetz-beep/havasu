@@ -80,6 +80,7 @@ export function TicketCards({ tone }: { tone?: "default" | "muted" | "primary" }
             Pick Your Night
           </h2>
         </div>
+
         <motion.div
           initial="hidden"
           whileInView="visible"
@@ -131,6 +132,29 @@ export function TicketCards({ tone }: { tone?: "default" | "muted" | "primary" }
             </motion.a>
           ))}
         </motion.div>
+
+        <div className="mt-12 max-w-4xl mx-auto border-y border-foreground/10 py-6 md:py-8">
+          <div className="flex flex-col md:flex-row items-center gap-6 md:gap-10">
+            <div className="flex-shrink-0 text-center md:text-left">
+              <p className="font-display uppercase tracking-[0.25em] text-xs text-muted-foreground">
+                Official Ticket Seller
+              </p>
+              <div className="mt-3 flex md:justify-start justify-center">
+                <Image
+                  src="/images/logo/seatmaxx.png"
+                  alt="SeatMaxx"
+                  width={720}
+                  height={144}
+                  className="h-10 md:h-12 w-auto"
+                />
+              </div>
+            </div>
+            <p className="text-sm md:text-base text-muted-foreground leading-relaxed text-center md:text-left">
+              SeatMaxx is the official ticket seller for the Legends of the West PRCA Rodeo. Do not purchase tickets from resellers or any other site. Only tickets bought through the links above are guaranteed valid at the gate.
+            </p>
+          </div>
+        </div>
+
         <p className="mt-8 text-center text-sm md:text-base text-muted-foreground">
           Already have tickets?{" "}
           <Link

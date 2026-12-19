@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { NAV, SITE } from "@/content/site";
 
@@ -91,7 +92,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-primary-foreground/20">
-        <div className="mx-auto max-w-7xl px-4 py-4 flex flex-wrap gap-4 justify-between text-xs opacity-80">
+        <div className="mx-auto max-w-7xl px-4 py-4 flex flex-wrap gap-4 justify-between items-center text-xs opacity-80">
           <p>© 2027 {SITE.name}. All rights reserved.</p>
           <p>
             <a href="/sitemap.xml" className="hover:text-accent">Sitemap</a>
@@ -99,6 +100,18 @@ export default function Footer() {
             <a href="/llms.txt" className="hover:text-accent">llms.txt</a>
             {" · "}
             <a href="/robots.txt" className="hover:text-accent">robots.txt</a>
+          </p>
+          <p className="inline-flex items-center gap-2">
+            <span className="opacity-70">Powered by</span>
+            <span className="inline-flex items-center rounded bg-white px-2 py-1">
+              <Image
+                src="/images/logo/seatmaxx.png"
+                alt="SeatMaxx"
+                width={720}
+                height={144}
+                className="h-4 w-auto"
+              />
+            </span>
           </p>
         </div>
       </div>
